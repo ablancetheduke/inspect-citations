@@ -52,6 +52,7 @@ PAGES = {
     "aurora_k2_09": "Boil-dry protection cuts power if filled below 0.3 L.",
 }
 
+
 @task
 def manual_qa() -> Task:
     return Task(
