@@ -1,0 +1,58 @@
+[
+  {
+    "id": "k2_q1",
+    "question": "How long after boiling does the Aurora K2 automatically shut off, and at what minimum water level does boil-dry protection cut power?",
+    "answer": "It shuts off 20 seconds after boiling and cuts power if operated with less than 0.3 L of water.",
+    "gold_id": "aurora_k2_02",
+    "alt_ids": ["aurora_k2_09"]
+  },
+  {
+    "id": "k2_q2",
+    "question": "How long does Keep-Warm hold the water temperature, and what temperature presets are available?",
+    "answer": "Keep-Warm holds the chosen temperature (70 C, 80 C, 90 C, or 100 C) for up to 45 minutes.",
+    "gold_id": "aurora_k2_05",
+    "alt_ids": ["aurora_k2_03"]
+  },
+  {
+    "id": "k2_q3",
+    "question": "What vinegar-to-water mixture and soak time should be used to descale the Aurora K2?",
+    "answer": "Mix 250 mL white vinegar with 250 mL water, boil once, let stand for 30 minutes, and rinse twice.",
+    "gold_id": "aurora_k2_08",
+    "alt_ids": ["aurora_k2_07"]
+  },
+  {
+    "id": "k2_q4",
+    "question": "How should I clean the power base?",
+    "answer": "Unplug it, wipe the exterior with a slightly damp cloth, dry completely, and never spray liquid cleaners onto the center electrical contact ring.",
+    "gold_id": "aurora_k2_04",
+    "alt_ids": []
+  },
+  {
+    "id": "k2_q5",
+    "question": "How do I remove and clean the spout filter?",
+    "answer": "Let the kettle cool, open the lid, pull the filter tab straight up, rinse under warm water, and brush gently with a soft nylon brush.",
+    "gold_id": "aurora_k2_06",
+    "alt_ids": []
+  },
+  {
+    "id": "k2_q6",
+    "question": "How can I mute the kettle's audible beeps?",
+    "answer": "Press and hold the TEMP and HOLD buttons together for 3 seconds while the kettle is in standby.",
+    "gold_id": "aurora_k2_10",
+    "alt_ids": []
+  },
+  {
+    "id": "k2_q7",
+    "question": "What is the rated power and maximum capacity of the Aurora K2?",
+    "answer": "1500 W rated power and 1.7 L maximum capacity.",
+    "gold_id": "aurora_k2_11",
+    "alt_ids": []
+  },
+  {
+    "id": "k2_q8",
+    "question": "How long is the Aurora K2 warranty period?",
+    "answer": "2 years from the original date of purchase for residential use.",
+    "gold_id": "aurora_k2_12",
+    "alt_ids": []
+  }
+]

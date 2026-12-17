@@ -1,0 +1,53 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inspect-citations"
+version = "0.1.0"
+description = "Inspect AI scorers for answers that cite their sources: exact match, cited-but-not-read, and grader-judged support"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "ablancetheduke" }]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["inspect-ai>=0.3.295"]
+
+[project.urls]
+Repository = "https://github.com/ablancetheduke/inspect-citations"
+
+[project.entry-points.inspect_ai]
+inspect_citations = "inspect_citations._registry"
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0", "ruff>=0.12.0", "mypy>=1.10"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+inspect_citations = ["py.typed"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "D"]
+ignore = ["D100", "D104", "D105", "D107"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["D"]
+"examples/**" = ["D"]
+
+[tool.mypy]
+strict = true
+packages = ["inspect_citations"]
+mypy_path = "src"
