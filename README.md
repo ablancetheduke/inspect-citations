@@ -28,7 +28,7 @@ Requires Python >= 3.11.
 
 ### Scorers and resolvers
 
-The package provides a default line-based citation parser (`line_citations(prefix="PAGE:", separator=",")`), two source resolvers (`from_mapping` for an in-memory corpus and `from_tool_results` for text the agent actually retrieved via tool calls), and three scorers:
+The package provides a default line-based citation parser (`line_citations(prefix="PAGE:", separator=(",", ";"))`, which accepts either separator), two source resolvers (`from_mapping` for an in-memory corpus and `from_tool_results` for text the agent actually retrieved via tool calls), and three scorers:
 
 - `citation_match(parser=line_citations(), target="metadata:gold_id", adjacency=0)`: deterministic check that at least one cited ID matches the gold ID (reading `state.metadata[key]` for `"metadata:<key>"` or `Target.text` for `"target"`). Setting `adjacency > 0` also matches IDs sharing a prefix whose trailing integer is within `±adjacency` (e.g., `manual_00082` and `manual_00083`).
 - `cited_read(parser=line_citations(), tool="read_page", arg="page_id")`: deterministic check that every cited ID was passed to `tool` before the final answer; scores `INCORRECT` if nothing is cited and lists unread IDs in the explanation.

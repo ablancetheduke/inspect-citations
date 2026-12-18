@@ -26,8 +26,8 @@ examples/toy_manual/  tiny self-written corpus + task showing all scorers (no th
 CitationParser = Callable[[str], list[str]]          # completion -> cited source ids
 SourceResolver = Callable[[TaskState, str], str | None]  # (state, id) -> source text, None if unknown
 
-def line_citations(prefix: str = "PAGE:", separator: str = ",") -> CitationParser
-    # ids on the LAST line starting with `prefix`; split on `separator` only (ids may contain spaces);
+def line_citations(prefix: str = "PAGE:", separator: str | Sequence[str] = (",", ";")) -> CitationParser
+    # ids on the LAST line starting with `prefix`; split on the separator(s) only, not spaces (ids may contain spaces);
     # strip whitespace and trailing punctuation . ; ) ` *
 
 def from_mapping(sources: Mapping[str, str]) -> SourceResolver

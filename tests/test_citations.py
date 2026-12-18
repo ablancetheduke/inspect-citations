@@ -18,10 +18,16 @@ from inspect_citations import citation_match, line_citations
         ("PAGE:_manual_1", ["_manual_1"]),
         ("There is no PAGE: line", []),
         ("PAGE: draft\nPAGE: ", []),
+        ("PAGE: doc_p012; doc_p013", ["doc_p012", "doc_p013"]),
+        ("PAGE: a, b; c", ["a", "b", "c"]),
     ],
 )
 def test_line_citations(completion: str, expected: list[str]) -> None:
     assert line_citations()(completion) == expected
+
+
+def test_single_separator_keeps_semicolons() -> None:
+    assert line_citations(separator=",")("PAGE: a; b, c") == ["a; b", "c"]
 
 
 def test_custom_citation_format() -> None:
